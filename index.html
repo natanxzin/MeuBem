@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Minha Garota</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="entrada">
+
+    <div class="entrada-card">
+
+        <h1>💙</h1>
+
+        <h2>Um Presente Pra Vc</h2>
+
+        <p>Clique para abrir.</p>
+
+        <button onclick="entrar()">
+             Entrar 
+        </button>
+
+    </div>
+
+</div>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hero">
+
+    <div class="card">
+
+        <h1> Para o Meu Bem </h1>
+
+        <p class="sub">
+            Você é a melhor parte dos meus dias.
+        </p>
+
+        <div class="fotos">
+            <img src="foto1.jpg" alt="Foto 1">
+            <img src="foto2.jpg" alt="Foto 2">
+        </div>
+
+        <div class="coracao">💙</div>
+
+        <div class="texto">
+
+            <p>
+
+                Minha Princesa
+
+                <br><br>
+
+                Você é a melhor pessoa do mundo, estar contigo é unico.
+                Eu adoro passar meus dias com você, é magnifico e me sinto seguro.
+                Estar com você, é saber que eu estou feliz ao maximo e me sinto bem.
+                Você deu cores aos meu dias, me fez se sentir importante, amado e unico.
+
+                <br><br>
+                Ti es a garota mais linda do universo, eu me encanto no seu sorriso, na sua voz, no seu jeito,
+                no brilho dos seus olhos, em sou extremamente apaixonado em como você é.
+
+                Eu sinto orgulho da mulher que você é, como aguenta tudo sozinha e sempre da o seu melhor,
+                eu vejo seu esforço, sua vontade, seu modo de pensar e agir, eu amo dizer o quanto você é inteligente,
+                como é uma pessoa bela e nao apenas de aparencia. Eu quero aprender a te amar da melhor forma, te escutar sempre,
+                te mostrar o seu valor, o quanto você merece ser amada, te demonstrar que apesar de tudo eu vou estar aqui pra ti.
+                Eu quero aprender a cada dia mais com você, viver coisas que ainda não vivi.
+                
+                Voce Maria Claudine com certeza é a mulher da minha vida,
+                Eu quero voce para sempre.
+
+                <br><br>
+
+                Eu te amo hoje,
+                amanhã
+                e para sempre.
+
+                Vou te amar mais a cada dia.
+                Eu lhe admiro e tenho orgulho de ti.
+
+                Eu te amo Maria Claudine 💙.
+
+            </p>
+
+        </div>
+
+        <footer>
+            Feito com amor 💙
+        </footer>
+
+    </div>
+
+</div>
+
+<script>
+
+function entrar(){
+
+    document.getElementById("musica").play();
+
+    document.getElementById("entrada").style.display = "none";
+
+}
+
+const coracoes = ["💙","🤍","💙","🤍"];
+
+for(let i = 0; i < 25; i++){
+
+    const coracao = document.createElement("div");
+
+    coracao.innerHTML =
+    coracoes[Math.floor(Math.random()*coracoes.length)];
+
+    coracao.className = "coracao-caindo";
+
+    coracao.style.left =
+    Math.random()*100 + "vw";
+
+    coracao.style.fontSize =
+    (20 + Math.random()*25) + "px";
+
+    coracao.style.animationDuration =
+    (12 + Math.random()*10) + "s";
+
+    coracao.style.animationDelay =
+    Math.random()*8 + "s";
+
+    document.body.appendChild(coracao);
+}
+
+</script>
+
+</body>
+</html>
